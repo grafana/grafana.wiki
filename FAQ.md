@@ -8,5 +8,5 @@
 
 * **Q.** How do I delete a dashboard? 
 
-  **A.** Locate the dashboard in the search/open dashboard popup (CTRL+F) and click the X on the left side.  
+  **A.** Click that dashboard page's jag,then bottom will hava an item "delete dashboard"
  
