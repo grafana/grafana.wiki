@@ -8,5 +8,5 @@
 
 * **Q.** How do I delete a dashboard? 
 
-  **A.** Click that dashboard page's jag,then bottom will hava an item "delete dashboard"
+  **A.** Click that dashboard page's jag,then bottom will have an item "delete dashboard"
  
