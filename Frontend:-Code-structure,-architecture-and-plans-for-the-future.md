@@ -35,14 +35,14 @@ refactor old tests to Jest whenever possible.
 We are in the process of migrating the complete code base to React. This will be a multi-year effort. The reasons for this work is to make sure Grafana remains a modern frontend application with clean and maintainable code. AngularJS has lots of issues that make complex HTML rendering expensive and hard to maintain. 
 We also see React being a much simpler and easy framework to learn and work with. It will likely remain relevant for much longer than AngularJS and most importantly it will be far easier to attract talented frontend developers if we use this framework than stick with AngularJS forever. 
 
-Currently, some whole pages are written in React and some components are written in react. It is easy to use a react component in an angular component. The other way around is a bit tricker but possible. 
+Currently, some whole pages are written in React and some components are written in react. It is easy to use a react component in an angular component. The other way around is a bit trickier but possible. 
 
-## In progress refactorings/rewrites
+## In progress refactoring/rewrites
 
-* React -> Angular rewrites
+* Angular -> React rewrites
 * Karma tests -> jest tests
 
-## Future refactorings/rewrites
+## Future refactoring/rewrites
 
 * Simplify code structure (move components out of app/core to app/components) 
 * Fix inconsistent naming of files. Angular and other js components use snake case file naming while react components use PascalCase.
