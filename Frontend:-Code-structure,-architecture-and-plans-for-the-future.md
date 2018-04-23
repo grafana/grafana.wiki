@@ -52,5 +52,6 @@ Currently, some whole pages are written in React and some components are written
 
 * In browser integration testing 
 * Plugin regression testing (capture images of different states of panels maybe?) 
+* Dashboard url state handled via viewStateSrv is very messy. 
 
  
