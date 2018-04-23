@@ -22,6 +22,7 @@ The frontend code lives in the public folder.
 * backendSrv:  used for all backend API requests and data source requests. 
 * templateSrv: used by dashboard components to interpolate a string containing template variables
 * timeSrv: used by dashboard components to interact with the dashboard time range
+* dashboardSrv: used to get current dashboard and save / load actions.
 * bridgeSrv: bridges React and angular world (especially around interacting with URL state)  
 
 ## Unit testing
