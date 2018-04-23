@@ -1,1 +1,0 @@
-If you want to have basic authentication for grafana, elasticsearch and graphite. [This nginx.conf gist](https://gist.github.com/oroce/8742704) will setup webserver hosting for grafana, and basic authentication reverse proxy for elasticsearch and graphite with all the correct CORS headers specified. 
