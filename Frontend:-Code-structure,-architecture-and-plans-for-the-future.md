@@ -47,6 +47,7 @@ Currently, some whole pages are written in React and some components are written
 * Simplify code structure (move components out of app/core to app/components) 
 * Fix inconsistent naming of files. Angular and other js components use snake case file naming while react components use PascalCase.
 * Make it possible to write panel and data source plugins in React.  
+* backendSrv and use of angular $http, need to migrate to fetch
 
 ## Challenges for the future
 
