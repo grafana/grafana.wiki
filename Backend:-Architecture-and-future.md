@@ -37,6 +37,21 @@ All new features that require state should be possible to configure using config
  * Avoid internal vars when possible. 
  * Reduce use of `init()` functions to only registret services/implementations
 
+### Settings refactoring 
+The plan is to move all settings to from package level vars in settings package to the setting.Cfg object. To access the settings services/components can inject this setting.Cfg object. 
+
+Cfg object: 
+https://github.com/grafana/grafana/blob/master/pkg/setting/setting.go#L184
+
+Injection example:
+https://github.com/grafana/grafana/blob/master/pkg/services/cleanup/cleanup.go#L19
+
+### Sqlstore refactoring
+The sqlstore handlers all use a global xorm engine variable. This should be refactored to use the Sqlstore instance. 
+
+### Http Handler refactoring
+Http handlers should be refactored to so the handler methods are on the HttpServer instance. This way they get access to HttpServer service dependencies (& Cfg object). 
+
 ## Style guide
 Our goal is to follow [golangs style guide](https://github.com/golang/go/wiki/CodeReviewComments) But we are not religious about it. 
 
