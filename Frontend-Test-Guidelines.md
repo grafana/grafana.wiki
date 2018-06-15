@@ -1,6 +1,7 @@
 ## General
 
-* A test for component `dir/a.ts` resides in `dir/specs/a.(jest|spec).ts`
+* A test for component `dir/a.ts` resides in `dir/specs/a.(jest|spec).ts`. 
+* A test for React component `dir/a.tsx` resides in `dir/a.jest.tsx`
 * Tests are unit tests and should not instantiate the whole app.
 * Learn from other, recently written tests.
 * Tests are written in Jest. **Note**: Old Karma tests are being migrated to Jest. If you need to modify old tests it's fine to do this for existing functions. If you add a new function or component, please set a up a new `.jest.ts` test file.
