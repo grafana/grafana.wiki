@@ -30,6 +30,8 @@ The frontend code lives in the public folder.
 We value clean & readable code that is loosely coupled and covered by unit tests. We use two test runners currently. Karma for older tests that require a browser to execute and Jest for newer tests. We always try to
 refactor old tests to Jest whenever possible. 
 
+See [our guidelines](https://github.com/grafana/grafana/wiki/Frontend-Test-Guidelines) for more details.
+
 ## React + Angular 
 
 We are in the process of migrating the complete code base to React. This will be a multi-year effort. The reasons for this work is to make sure Grafana remains a modern frontend application with clean and maintainable code. AngularJS has lots of issues that make complex HTML rendering expensive and hard to maintain. 
