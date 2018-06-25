@@ -12,7 +12,7 @@
 * When instantiating classes try to provide the absolute minimum in the constructor.
 * Keep the tests as framework-agnostic as possible, e.g.,:
   * remove angular-specific mocks
-  * replace `ctx.$q.when()` with `Promise.resolve()`
+  * replace `ctx.$q.when()` with `Promise.resolve()`. Use the `q` package to handle cases where `.finally()` is a problem: `q.when()`.
 
 ## Structure
 
