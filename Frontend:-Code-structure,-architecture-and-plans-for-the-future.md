@@ -41,7 +41,6 @@ Currently, some whole pages are written in React and some components are written
 ## In progress refactoring/rewrites
 
 * Angular -> React rewrites
-* Karma tests -> jest tests
 
 ## Future refactoring/rewrites
 
