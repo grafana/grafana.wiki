@@ -27,10 +27,9 @@ The frontend code lives in the public folder.
 
 ## Unit testing
 
-We value clean & readable code that is loosely coupled and covered by unit tests. We use two test runners currently. Karma for older tests that require a browser to execute and Jest for newer tests. We always try to
-refactor old tests to Jest whenever possible. 
+We value clean & readable code that is loosely coupled and covered by unit tests. We use [Jest](https://jestjs.io/) for all of our JavaScript tests.
 
-See [our guidelines](https://github.com/grafana/grafana/wiki/Frontend-Test-Guidelines) for more details.
+see [our guidelines](https://github.com/grafana/grafana/wiki/Frontend-Test-Guidelines) for more details.
 
 ## React + Angular 
 
